@@ -1,12 +1,12 @@
 # Decision Tree Classification
 
-## 📌 Overview
+## Overview
 
 This project uses a Decision Tree model for classification using the Breast Cancer dataset.
 
 ---
 
-## 🔹 Models Used
+## Models Used
 
 * Gini
 * Entropy
@@ -15,7 +15,7 @@ This project uses a Decision Tree model for classification using the Breast Canc
 
 ---
 
-## 📊 Metrics
+## Metrics
 
 * Accuracy
 * Confusion Matrix
@@ -25,7 +25,7 @@ This project uses a Decision Tree model for classification using the Breast Canc
 
 ---
 
-## ▶️ Run
+## Run
 
 ```bash
 pip install numpy pandas scikit-learn matplotlib seaborn
@@ -35,6 +35,6 @@ python c.py
 ---
 
 
-## 👨‍💻 Author
+## Author
 
 Prashanth Malagi
